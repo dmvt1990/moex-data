@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-06T22:38:10Z",
+    "fetched_at": "2026-12-07T06:26:08Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-04",
+    "effective_from": "2026-12-07",
     "unit": "%_per_annum",
     "history": [
       {
@@ -947,6 +947,10 @@
       {
         "date": "2026-12-04",
         "rate": 14.0
+      },
+      {
+        "date": "2026-12-07",
+        "rate": 14.0
       }
     ]
   },
@@ -968,7 +972,7 @@
   },
   "fx_rates": {
     "from": "2026-01-01",
-    "to": "2026-12-06",
+    "to": "2026-12-07",
     "USD": [
       {
         "date": "2026-01-13",

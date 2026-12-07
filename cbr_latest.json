@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-06T22:38:04Z",
+    "fetched_at": "2026-12-07T06:26:01Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-04",
+    "effective_from": "2026-12-07",
     "unit": "%_per_annum"
   },
   "ruonia": {
