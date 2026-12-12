@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-11T09:58:36Z",
+    "fetched_at": "2026-12-12T05:10:43Z",
     "source": "cbr.ru"
   },
   "key_rate": {
@@ -10,26 +10,26 @@
   },
   "ruonia": {
     "latest": {
-      "date": "2026-12-09",
-      "rate": 13.95
+      "date": "2026-12-10",
+      "rate": 14.08
     }
   },
   "fx_rates": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "GBP": {
-      "rate": 108.0171,
+      "rate": 107.0688,
       "nominal": 1
     },
     "USD": {
-      "rate": 82.7717,
+      "rate": 82.7937,
       "nominal": 1
     },
     "EUR": {
-      "rate": 90.0556,
+      "rate": 89.8726,
       "nominal": 1
     },
     "CNY": {
-      "rate": 12.3324,
+      "rate": 12.3578,
       "nominal": 1
     }
   },
@@ -51,8 +51,8 @@
   },
   "gold": {
     "latest": {
-      "date": "2026-12-11",
-      "rate": 10089.56
+      "date": "2026-12-12",
+      "rate": 9964.07
     },
     "unit": "RUB_per_gram"
   },
