@@ -1,35 +1,35 @@
 {
   "meta": {
-    "fetched_at": "2026-12-14T20:26:45Z",
+    "fetched_at": "2026-12-15T18:29:08Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-14",
+    "effective_from": "2026-12-15",
     "unit": "%_per_annum"
   },
   "ruonia": {
     "latest": {
-      "date": "2026-12-11",
-      "rate": 14.17
+      "date": "2026-12-14",
+      "rate": 14.14
     }
   },
   "fx_rates": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "GBP": {
-      "rate": 107.9086,
+      "rate": 107.193,
       "nominal": 1
     },
     "USD": {
-      "rate": 83.4818,
+      "rate": 83.3603,
       "nominal": 1
     },
     "EUR": {
-      "rate": 90.3273,
+      "rate": 89.6457,
       "nominal": 1
     },
     "CNY": {
-      "rate": 12.3961,
+      "rate": 12.3735,
       "nominal": 1
     }
   },
@@ -50,7 +50,10 @@
     "source": "cbr.ru/dataservice datasetId=7 «Всего»"
   },
   "gold": {
-    "latest": null,
+    "latest": {
+      "date": "2026-12-15",
+      "rate": 9907.99
+    },
     "unit": "RUB_per_gram"
   },
   "trade": {
