@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-18T04:03:09Z",
+    "fetched_at": "2026-12-18T14:41:54Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-17",
+    "effective_from": "2026-12-18",
     "unit": "%_per_annum",
     "history": [
       {
@@ -983,22 +983,26 @@
       {
         "date": "2026-12-17",
         "rate": 14.0
+      },
+      {
+        "date": "2026-12-18",
+        "rate": 14.0
       }
     ]
   },
   "ruonia": {
     "latest": {
-      "date": "2026-12-16",
-      "rate": 13.95
+      "date": "2026-12-17",
+      "rate": 13.87
     },
     "history": [
       {
-        "date": "2026-12-15",
-        "rate": 14.16
-      },
-      {
         "date": "2026-12-16",
         "rate": 13.95
+      },
+      {
+        "date": "2026-12-17",
+        "rate": 13.87
       }
     ]
   },
