@@ -1,35 +1,35 @@
 {
   "meta": {
-    "fetched_at": "2026-12-21T04:07:29Z",
+    "fetched_at": "2026-12-21T17:36:31Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-18",
+    "effective_from": "2026-12-21",
     "unit": "%_per_annum"
   },
   "ruonia": {
     "latest": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "rate": 13.87
     }
   },
   "fx_rates": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "GBP": {
-      "rate": 106.3851,
+      "rate": 106.3192,
       "nominal": 1
     },
     "USD": {
-      "rate": 83.4458,
+      "rate": 83.2114,
       "nominal": 1
     },
     "EUR": {
-      "rate": 89.3788,
+      "rate": 89.0695,
       "nominal": 1
     },
     "CNY": {
-      "rate": 12.3702,
+      "rate": 12.3718,
       "nominal": 1
     }
   },
@@ -42,9 +42,9 @@
   },
   "m2": {
     "latest": {
-      "period": "2026-11",
-      "value_bln_rub": 138358.6,
-      "yoy_pct": 12.2
+      "period": "2026-12",
+      "value_bln_rub": 139819.6,
+      "yoy_pct": 11.86
     },
     "unit": "bln_rub | %_yoy",
     "source": "cbr.ru/dataservice datasetId=7 «Всего»"
