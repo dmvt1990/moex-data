@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-23T00:10:20Z",
+    "fetched_at": "2026-12-23T11:11:40Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-22",
+    "effective_from": "2026-12-23",
     "unit": "%_per_annum",
     "history": [
       {
@@ -994,6 +994,10 @@
       },
       {
         "date": "2026-12-22",
+        "rate": 14.0
+      },
+      {
+        "date": "2026-12-23",
         "rate": 14.0
       }
     ]
