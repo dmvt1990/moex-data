@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-24T21:01:56Z",
+    "fetched_at": "2026-12-25T04:46:43Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-24",
+    "effective_from": "2026-12-25",
     "unit": "%_per_annum"
   },
   "ruonia": {
@@ -51,8 +51,8 @@
   },
   "gold": {
     "latest": {
-      "date": "2026-12-24",
-      "rate": 9549.39
+      "date": "2026-12-25",
+      "rate": 9448.05
     },
     "unit": "RUB_per_gram"
   },
