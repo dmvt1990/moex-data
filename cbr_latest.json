@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-25T21:06:53Z",
+    "fetched_at": "2026-12-26T04:43:41Z",
     "source": "cbr.ru"
   },
   "key_rate": {
@@ -51,8 +51,8 @@
   },
   "gold": {
     "latest": {
-      "date": "2026-12-25",
-      "rate": 9448.05
+      "date": "2026-12-26",
+      "rate": 9594.33
     },
     "unit": "RUB_per_gram"
   },
