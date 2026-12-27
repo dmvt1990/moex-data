@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-26T23:25:52Z",
+    "fetched_at": "2026-12-27T04:30:29Z",
     "source": "cbr.ru"
   },
   "key_rate": {
@@ -50,10 +50,7 @@
     "source": "cbr.ru/dataservice datasetId=7 «Всего»"
   },
   "gold": {
-    "latest": {
-      "date": "2026-12-26",
-      "rate": 9594.33
-    },
+    "latest": null,
     "unit": "RUB_per_gram"
   },
   "trade": {
