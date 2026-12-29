@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-28T18:35:55Z",
+    "fetched_at": "2026-12-29T02:45:54Z",
     "source": "cbr.ru"
   },
   "key_rate": {
@@ -12,6 +12,25 @@
     "latest": {
       "date": "2026-12-25",
       "rate": 13.76
+    }
+  },
+  "fx_rates": {
+    "date": "2026-12-29",
+    "GBP": {
+      "rate": 104.4085,
+      "nominal": 1
+    },
+    "USD": {
+      "rate": 81.9726,
+      "nominal": 1
+    },
+    "EUR": {
+      "rate": 87.6697,
+      "nominal": 1
+    },
+    "CNY": {
+      "rate": 12.264,
+      "nominal": 1
     }
   },
   "inflation": {
@@ -31,7 +50,10 @@
     "source": "cbr.ru/dataservice datasetId=7 «Всего»"
   },
   "gold": {
-    "latest": null,
+    "latest": {
+      "date": "2026-12-29",
+      "rate": 9602.37
+    },
     "unit": "RUB_per_gram"
   },
   "trade": {
@@ -680,8 +702,5 @@
       }
     ],
     "source": "cbr.ru/dataservice publicationId=9 datasetId=13 «Товары»"
-  },
-  "errors": {
-    "fx_rates": "HTTPSConnectionPool(host='cbr.ru', port=443): Max retries exceeded with url: /scripts/XML_daily.asp (Caused by ConnectTimeoutError(<HTTPSConnection(host='cbr.ru', port=443) at 0x7fcf13046660>, 'Connection to cbr.ru timed out. (connect timeout=15)'))"
   }
 }
