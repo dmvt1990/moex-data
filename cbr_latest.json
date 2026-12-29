@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-29T12:00:41Z",
+    "fetched_at": "2026-12-29T22:00:14Z",
     "source": "cbr.ru"
   },
   "key_rate": {
@@ -15,21 +15,21 @@
     }
   },
   "fx_rates": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "GBP": {
-      "rate": 104.4085,
+      "rate": 105.0144,
       "nominal": 1
     },
     "USD": {
-      "rate": 81.9726,
+      "rate": 82.081,
       "nominal": 1
     },
     "EUR": {
-      "rate": 87.6697,
+      "rate": 87.6379,
       "nominal": 1
     },
     "CNY": {
-      "rate": 12.264,
+      "rate": 12.2955,
       "nominal": 1
     }
   },
