@@ -1,17 +1,17 @@
 {
   "meta": {
-    "fetched_at": "2026-12-29T02:45:54Z",
+    "fetched_at": "2026-12-29T12:00:41Z",
     "source": "cbr.ru"
   },
   "key_rate": {
     "current": 14.0,
-    "effective_from": "2026-12-28",
+    "effective_from": "2026-12-29",
     "unit": "%_per_annum"
   },
   "ruonia": {
     "latest": {
-      "date": "2026-12-25",
-      "rate": 13.76
+      "date": "2026-12-28",
+      "rate": 13.75
     }
   },
   "fx_rates": {
