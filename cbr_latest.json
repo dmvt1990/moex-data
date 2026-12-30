@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-30T05:04:30Z",
+    "fetched_at": "2026-12-30T15:47:01Z",
     "source": "cbr.ru"
   },
   "key_rate": {
@@ -10,26 +10,26 @@
   },
   "ruonia": {
     "latest": {
-      "date": "2026-12-28",
-      "rate": 13.75
+      "date": "2026-12-29",
+      "rate": 13.97
     }
   },
   "fx_rates": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "GBP": {
-      "rate": 105.0144,
+      "rate": 106.0361,
       "nominal": 1
     },
     "USD": {
-      "rate": 82.081,
+      "rate": 83.0028,
       "nominal": 1
     },
     "EUR": {
-      "rate": 87.6379,
+      "rate": 88.4976,
       "nominal": 1
     },
     "CNY": {
-      "rate": 12.2955,
+      "rate": 12.4264,
       "nominal": 1
     }
   },
@@ -58,10 +58,10 @@
   },
   "trade": {
     "latest": {
-      "period": "2026-Q2",
-      "export_bln": 450.2,
-      "import_bln": 324.7,
-      "balance_bln": 125.5
+      "period": "2026-Q3",
+      "export_bln": 471.9,
+      "import_bln": 339.4,
+      "balance_bln": 132.5
     },
     "unit": "bln_usd, trailing 4 quarters",
     "history": [
@@ -613,77 +613,77 @@
       {
         "period": "2022-Q1",
         "export_bln": 555.4,
-        "import_bln": 307.9
+        "import_bln": 307.8
       },
       {
         "period": "2022-Q2",
-        "export_bln": 592.6,
-        "import_bln": 289.2
+        "export_bln": 592.4,
+        "import_bln": 289.1
       },
       {
         "period": "2022-Q3",
-        "export_bln": 602.2,
+        "export_bln": 601.8,
         "import_bln": 280.4
       },
       {
         "period": "2022-Q4",
-        "export_bln": 592.1,
+        "export_bln": 590.7,
         "import_bln": 276.5
       },
       {
         "period": "2023-Q1",
-        "export_bln": 541.8,
-        "import_bln": 281.4
+        "export_bln": 540.5,
+        "import_bln": 281.8
       },
       {
         "period": "2023-Q2",
-        "export_bln": 493.4,
-        "import_bln": 301.8
+        "export_bln": 492.3,
+        "import_bln": 302.2
       },
       {
         "period": "2023-Q3",
-        "export_bln": 460.8,
-        "import_bln": 308.6
+        "export_bln": 459.9,
+        "import_bln": 309.0
       },
       {
         "period": "2023-Q4",
-        "export_bln": 424.7,
-        "import_bln": 303.1
+        "export_bln": 424.0,
+        "import_bln": 303.4
       },
       {
         "period": "2024-Q1",
-        "export_bln": 422.4,
-        "import_bln": 295.5
+        "export_bln": 421.9,
+        "import_bln": 295.7
       },
       {
         "period": "2024-Q2",
-        "export_bln": 425.3,
-        "import_bln": 289.6
+        "export_bln": 424.8,
+        "import_bln": 290.2
       },
       {
         "period": "2024-Q3",
-        "export_bln": 425.3,
-        "import_bln": 292.5
+        "export_bln": 424.8,
+        "import_bln": 293.1
       },
       {
         "period": "2024-Q4",
-        "export_bln": 433.6,
-        "import_bln": 301.5
+        "export_bln": 434.9,
+        "import_bln": 301.6
       },
       {
         "period": "2025-Q1",
-        "export_bln": 429.0,
-        "import_bln": 301.2
+        "export_bln": 430.1,
+        "import_bln": 301.1
       },
       {
         "period": "2025-Q2",
-        "export_bln": 421.3,
-        "import_bln": 305.1
+        "export_bln": 422.4,
+        "import_bln": 304.5
       },
       {
         "period": "2025-Q3",
-        "export_bln": 420.0,
-        "import_bln": 302.9
+        "export_bln": 421.0,
+        "import_bln": 302.4
       },
       {
         "period": "2025-Q4",
@@ -693,12 +693,17 @@
       {
         "period": "2026-Q1",
         "export_bln": 423.2,
-        "import_bln": 313.4
+        "import_bln": 313.8
       },
       {
         "period": "2026-Q2",
-        "export_bln": 450.2,
-        "import_bln": 324.7
+        "export_bln": 451.6,
+        "import_bln": 324.9
+      },
+      {
+        "period": "2026-Q3",
+        "export_bln": 471.9,
+        "import_bln": 339.4
       }
     ],
     "source": "cbr.ru/dataservice publicationId=9 datasetId=13 «Товары»"
